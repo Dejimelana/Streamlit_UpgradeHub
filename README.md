@@ -4,9 +4,9 @@
 Este repositorio contiene un dashboard interactivo desarrollado en **Streamlit** para realizar un Análisis Exploratorio de Datos (EDA) sobre el dataset del Titanic. Este trabajo corresponde al primer desafío práctico del bootcamp *CSIC Data&IA* de Upgrade‑Hub y fue diseñado para ofrecer una experiencia clara, reproducible y enfocada en la visualización de hallazgos.
 
 ---
-## 🎯 Resumen ejecutivo (qué hicimos)
+## 🎯 Resumen ejecutivo
 
-Creamos una aplicación web ligera que permite cargar y filtrar el dataset del Titanic, explorar estadísticas descriptivas, visualizar relaciones clave entre variables y generar gráficos personalizados. El objetivo fue transformar datos crudos en insights accionables para un público técnico y no técnico.
+Ésta, es una aplicación web ligera que permite cargar y filtrar el dataset del Titanic, explorar estadísticas descriptivas, visualizar relaciones clave entre variables y generar gráficos personalizados. El objetivo fue transformar datos crudos en insights accionables para un público técnico y no técnico.
 Contrato del proyecto (inputs / outputs / criterios de éxito):
 
 - Inputs: `data/titanic_clean.csv` (por defecto) o CSV personalizado subido por el usuario.
@@ -74,7 +74,7 @@ La app abrirá una pestaña en tu navegador (por defecto http://localhost:8501) 
 
 ## ✅ Buenas prácticas y notas técnicas (como Project Manager)
 
-- Mantuvimos separación clara entre lógica de carga, filtrado y generación de gráficos.
+- Separación clara entre lógica de carga, filtrado y generación de gráficos.
 - El código utiliza caching (`@st.cache_data`) para optimizar la recarga del dataset.
 - Recomendación: añadir un fichero `requirements.txt` para fijar versiones antes de compartir o desplegar.
 
@@ -91,10 +91,6 @@ Posibles mejoras a corto plazo:
 - `README.md` — Este documento.
 
 ---
-## 🧾 Créditos y contexto
 
-Este trabajo es el primer proyecto práctico del bootcamp **CSIC Data&IA** impartido por **Upgrade‑Hub**. Fue desarrollado con fines educativos para practicar EDA, visualización y buenas prácticas de ingeniería reproducible.
-
----
 
 
